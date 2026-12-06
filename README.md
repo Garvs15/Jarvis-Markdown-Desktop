@@ -1,36 +1,116 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# JARVIS Markdown Desktop 🤖
 
-## Getting Started
+An AI-powered desktop assistant inspired by Iron Man's JARVIS, designed to bring intelligent conversations, real-time voice interaction, memory management, and system awareness into one unified experience.
 
-First, run the development server:
+## 🚀 Overview
+
+JARVIS is an intelligent personal assistant that combines modern AI capabilities with a futuristic interface. It is designed to support natural voice conversations, contextual memory, web research, system monitoring, and desktop interactions.
+
+## ✨ Features
+
+- **Real-Time AI Conversations:** Natural AI-powered interactions using Google's Gemini API.
+- **Voice Interaction:** Real-time speech-to-speech communication with support for voice interruption.
+- **Multiple AI Voices:** Choose from multiple voice options for a personalized experience.
+- **Memory Vault:** Store, browse, search, edit, and manage contextual memories.
+- **AI Briefings:** Get structured briefings and useful information.
+- **Web Search:** Research topics and gather information from the web.
+- **System Monitoring:** Monitor CPU, memory, GPU, network, uptime, and running processes.
+- **Desktop Automation:** Perform supported desktop actions through the local application.
+- **Futuristic UI:** Interactive interface with animations and a 3D-inspired visual experience.
+
+## 🛠️ Tech Stack
+
+- **Frontend:** Next.js, React.js, JavaScript
+- **Styling:** Tailwind CSS
+- **AI Integration:** Google Gemini API
+- **Real-Time Communication:** WebSockets
+- **3D Graphics:** Three.js, React Three Fiber
+- **State Management:** Zustand
+- **Desktop Integration:** Native operating-system APIs and Node.js
+
+*Adjust this list to match the dependencies actually used in the project.*
+
+## 📸 Screenshots
+
+Add screenshots of your application's interface here.
+
+```md
+![JARVIS Dashboard](./screenshots/dashboard.png)
+```
+
+## ⚙️ Installation and Setup
+
+### Prerequisites
+
+- Node.js (LTS recommended)
+- npm
+- Google Gemini API key
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Garvs15/Jarvis-Markdown-Desktop.git
+```
+
+### 2. Navigate to the project
+
+```bash
+cd Jarvis-Markdown-Desktop
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure environment variables
+
+Create a `.env.local` file in the project root:
+
+```env
+GEMINI_API_KEY=your_gemini_api_key
+```
+
+Add any other environment variables required by your application.
+
+### 5. Run the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## 🏗️ Build for Production
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+## 🔐 Security
 
-To learn more about Next.js, take a look at the following resources:
+- Keep API keys and credentials private.
+- Never commit `.env.local` or other secret files.
+- Use environment variables for sensitive configuration.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🗺️ Future Improvements
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Enhanced long-term conversational memory.
+- More advanced desktop automation.
+- Expanded AI tool integrations.
+- Improved system diagnostics.
+- Cross-platform desktop support.
 
-## Deploy on Vercel
+## 👨‍💻 Author
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+**Garv Singla**
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- GitHub: [@Garvs15](https://github.com/Garvs15)
+
+---
+
+⭐ If you find this project interesting, consider giving it a star!
+
+**Built with curiosity, AI, and inspiration from Iron Man's JARVIS.**
