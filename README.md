@@ -28,8 +28,6 @@ JARVIS is an intelligent personal assistant that combines modern AI capabilities
 - **State Management:** Zustand
 - **Desktop Integration:** Native operating-system APIs and Node.js
 
-*Adjust this list to match the dependencies actually used in the project.*
-
 ## 📸 Screenshots
 
 <p align="center">
