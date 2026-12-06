@@ -32,11 +32,19 @@ JARVIS is an intelligent personal assistant that combines modern AI capabilities
 
 ## 📸 Screenshots
 
-Add screenshots of your application's interface here.
+<p align="center">
+  <img src="./public/screenshots/landing.jpg" width="48%" />
+  <img src="./public/screenshots/dashboard.jpg" width="48%" />
+</p>
 
-```md
-![JARVIS Dashboard](./screenshots/dashboard.png)
-```
+<p align="center">
+  <img src="./public/screenshots/memory-vault.jpg" width="48%" />
+  <img src="./public/screenshots/settings.jpg" width="48%" />
+</p>
+
+<p align="center">
+  <img src="./public/screenshots/mobile.jpg" width="48%" />
+</p>
 
 ## ⚙️ Installation and Setup
 
